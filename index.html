@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayudia Farihah | Portofolio</title>
+  <meta name="description" content="Portofolio Ayudia Farihah, mahasiswa Teknik Informatika Universitas Sriwijaya yang tertarik pada UI/UX, web development, dan game development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#konten">Lewati ke konten</a>
+
+  <header class="site-header">
+    <a class="brand" href="#beranda">Ayudia Farihah</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="konten">
+    <section id="beranda" class="hero">
+      <div class="hero-text">
+        <h1>Ayudia Farihah</h1>
+        <p class="hero-role">Mahasiswa Teknik Informatika | Universitas Sriwijaya</p>
+        <p class="hero-lead">Saya mengeksplorasi dunia teknologi melalui desain kreatif, pengembangan web, dan inovasi digital. Senang belajar, berkarya, serta menciptakan pengalaman digital yang bermakna.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#proyek">Lihat proyek</a>
+          <a class="btn btn-ghost" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+      <figure class="hero-art" aria-hidden="true">
+        <div id="pixel-tree" class="pixel-grid"></div>
+      </figure>
+    </section>
+
+    <section id="tentang" class="section">
+      <h2>Tentang saya</h2>
+      <p>Perkenalkan, saya Ayudia Farihah, mahasiswa Jurusan Teknik Informatika Universitas Sriwijaya. Saya memiliki ketertarikan dalam bidang UI/UX Design, Web Development, dan Game Development. Saya senang mempelajari teknologi baru, mengeksplorasi ide kreatif, serta mengembangkan solusi digital yang menarik dan fungsional.</p>
+      <p>Selama masa perkulihan, saya telah mengerjakan berbagai proyek akademik, baik secara individu maupun berkelompok. Beberapa di antaranya meliputi perancangan prototype aplikasi menggunakan Figma, pengembangan tampilan website menggunakan HTML dan CSS, serta pembuatan game sederhana dengan menerapkan konsep struktur data.</p>
+    </section>
+
+    <section id="keahlian" class="section">
+      <h2>Keahlian</h2>
+      <ul class="skills">
+        <li>Figma</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+      </ul>
+      <p class="note">Saya sedang memperdalam HTML dan CSS lewat proyek-proyek di bawah ini.</p>
+    </section>
+
+    <section id="proyek" class="section">
+      <h2>Proyek</h2>
+      <div class="filters" role="group" aria-label="Filter proyek">
+        <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-filter="ui-ux" aria-pressed="false">UI/UX</button>
+        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" data-filter="game" aria-pressed="false">Game</button>
+      </div>
+      <ul id="project-list" class="projects"></ul>
+    </section>
+
+    <section id="kontak" class="section">
+      <h2>Kontak</h2>
+      <p>Mari terhubung dan berkolaborasi! Hubungi saya melalui:</p>
+      <ul class="contact">
+        <li>
+          <a href="mailto:tinkarael@gmail.com">ayudiafarihah1002@gmail.com</a>
+          <button id="copy-email" type="button" data-email="tinkarael@gmail.com">Salin email</button>
+        </li>
+        <li><a href="https://instagram.com/ayyudia.farihah" target="_blank" rel="noopener">Instagram @ayyudia.farihah</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Ayudia Farihah</p>
+  </footer>
+</body>
+</html>
